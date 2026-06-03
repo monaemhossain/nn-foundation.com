@@ -1,0 +1,6 @@
+     /* Smooth scrolling for anchor links */
+        html { scroll-behavior: smooth; }
+        
+        /* Accessibility focus styles */
+        :focus { outline: 3px solid #F39C12; outline-offset: 2px; }
+   
